@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+data/
+models/
+*.pkl
+.streamlit/
+.vscode/
+
