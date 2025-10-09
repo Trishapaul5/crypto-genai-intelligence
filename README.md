@@ -265,14 +265,6 @@ Focus: Time Series Analysis, Risk Management, GenAI
 Skills: Python, Statistical Modeling, ML, Financial Analytics  
 Career Goal: Data Science, Quantitative Analysis, Financial Engineering
 
-🎓 Project Alignment with KPMG JD
-
-✅ GenAI Awareness: Local LLM, semantic search, prompt engineering
-✅ Python Proficiency: Advanced use of NumPy, Pandas, statistical libraries
-✅ Statistical Knowledge: GARCH, VaR, Monte Carlo, hypothesis testing
-✅ Data Visualization: Interactive dashboards, professional UI
-✅ Business Context: Risk management, investment analytics
-✅ Problem Solving: End-to-end solution from data to insights
 
 📧 Contact
 
